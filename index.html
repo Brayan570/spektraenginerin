@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spektra Ingeniería - Desarrollo de Software</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">⚡ Spektra Ingeniería</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#fundadores">Fundadores</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h2>Soluciones de software a la medida</h2>
+      <p>Impulsamos tu negocio con innovación tecnológica, diseño atractivo y software de alto impacto.</p>
+      <a href="#contacto" class="btn">Comienza tu proyecto</a>
+    </div>
+  </section>
+
+  <section id="fundadores" class="founders section">
+    <h2>Fundadores</h2>
+    <div class="founder-grid">
+      <div class="founder-card fade-in">
+        <img src="img/fundador1.jpg" alt="Foto de Juan Pérez" />
+        <h3>Juan Pérez</h3>
+        <p>Co-fundador y CEO. Experto en arquitectura de software y gestión de proyectos.</p>
+      </div>
+      <div class="founder-card fade-in">
+        <img src="img/fundador2.jpg" alt="Foto de María Gómez" />
+        <h3>María Gómez</h3>
+        <p>Co-fundadora y CTO. Especialista en desarrollo frontend y experiencia de usuario.</p>
+      </div>
+      <div class="founder-card fade-in">
+        <img src="img/fundador3.jpg" alt="Foto de Carlos Ruiz" />
+        <h3>Carlos Ruiz</h3>
+        <p>Co-fundador y Lead Developer. Apasionado por la innovación y tecnologías backend.</p>
+      </div>
+    </div>
+  </section>
+    <!-- Sección Proyectos -->
+<section id="proyectos" class="projects section">
+  <h2>Proyectos</h2>
+  <div class="project-grid">
+    <div class="project-card fade-in">
+      <img src="WhatsApp Image 2025-09-27 at 4.29.20 PM.jpeg" alt="Proyecto 1">
+      <h3>Proyecto 1</h3>
+      <p>Plataforma web para gestión de tareas en equipo.</p>
+      <button class="btn demo-btn" data-url="https://brayan570.github.io/react-app/">Demo</button>
+    </div>
+    <div class="project-card fade-in">
+      <img src="WhatsApp Image 2025-09-27 at 4.39.09 PM.jpeg" alt="Proyecto 2">
+      <h3>Proyecto 2</h3>
+      <p>Aplicación móvil para control de hábitos diarios.</p>
+      <button class="btn demo-btn" data-url="https://brayan570.github.io/marketplace/">Demo</button>
+    </div>
+    <div class="project-card fade-in">
+      <img src="WhatsApp Image 2025-09-27 at 4.41.24 PM.jpeg" alt="Proyecto 3">
+      <h3>Proyecto 3</h3>
+      <p>Dashboard interactivo para análisis de datos.</p>
+      <button class="btn demo-btn" data-url="https://brayan570.github.io/clinica_dental/">Demo</button>
+    </div>
+    <div class="project-card fade-in">
+      <img src="img/proyecto4.jpg" alt="Proyecto 4">
+      <h3>Proyecto 4</h3>
+      <p>Chatbot inteligente para atención al cliente.</p>
+      <button class="btn demo-btn" data-url="https://github.com/usuario/proyecto4">Demo</button>
+    </div>
+    <div class="project-card fade-in">
+      <img src="img/proyecto5.jpg" alt="Proyecto 5">
+      <h3>Proyecto 5</h3>
+      <p>E-commerce con pasarela de pagos integrada.</p>
+      <button class="btn demo-btn" data-url="https://github.com/usuario/proyecto5">Demo</button>
+    </div>
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="projectModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <iframe id="modalFrame" src="" frameborder="0"></iframe>
+  </div>
+</div>
+
+
+  <section id="contacto" class="contact section">
+    <h2>Contacto</h2>
+    <form id="contactForm">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Spektra Ingeniería. Todos los derechos reservados.</p>
+  </footer>
+
+  <div id="toast"></div>
+
+  <script src="scrip.js"></script>
+</body>
+</html>
